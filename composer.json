@@ -1,0 +1,9 @@
+{
+  "name": "jsonzy/jsonzy",
+  "description": "Finds the changes in a JSON API response that break an app",
+  "type": "project",
+  "require": { "php": ">=8.2", "ext-json": "*" },
+  "require-dev": { "phpunit/phpunit": "^9.6 || ^10.5 || ^11.0" },
+  "autoload": { "psr-4": { "Jsonzy\\": "src/" } },
+  "scripts": { "test": "phpunit" }
+}

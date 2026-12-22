@@ -1,0 +1,11 @@
+{
+  "id": 1042,
+  "total": 2500,
+  "order_date": "2026-01-31",
+  "customer": {
+    "name": "Arun",
+    "phone": "9876543210",
+    "city": "Chennai"
+  },
+  "paid": true
+}

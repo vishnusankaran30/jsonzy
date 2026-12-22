@@ -1,0 +1,8 @@
+{
+  "page": 1,
+  "users": [
+    { "id": "u-1", "name": "Priya", "email": "priya@example.com", "score": 80.5, "tags": ["new"] },
+    { "id": "u-2", "name": "Karthik", "score": 95, "tags": [] }
+  ],
+  "next_page": null
+}

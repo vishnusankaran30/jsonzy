@@ -1,0 +1,12 @@
+{
+  "id": 1042,
+  "total": "2500",
+  "order_date": "31/01/2026",
+  "customer": {
+    "name": "Arun",
+    "mobile": "9876543210",
+    "city": null
+  },
+  "paid": true,
+  "coupon": "NEW10"
+}

@@ -1,0 +1,7 @@
+{
+  "page": 1,
+  "users": [
+    { "id": 1, "name": "Priya", "email": "priya@example.com", "score": 80 },
+    { "id": 2, "name": "Karthik", "email": "karthik@example.com", "score": 95 }
+  ]
+}

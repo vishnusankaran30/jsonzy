@@ -1,0 +1,11 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# Only the website, the assets and the API are public
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(src|tests|bin|frontend|examples)(/|$) - [F,L]
+  RewriteRule (^|/)\. - [F,L]
+  RewriteRule ^(composer\.json|phpunit\.xml|Dockerfile|render\.yaml|README\.md)$ - [F,L]
+  RewriteRule ^api/compare/?$ api/compare.php [L]
+</IfModule>

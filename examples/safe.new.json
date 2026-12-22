@@ -1,0 +1,5 @@
+{
+  "product": { "id": 7, "name": "Notebook", "price": 135, "currency": "INR" },
+  "in_stock": true,
+  "offers": []
+}
